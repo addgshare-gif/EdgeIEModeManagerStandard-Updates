@@ -1,9 +1,9 @@
 {
   "Product": "Edge IE Mode Manager Standard",
-  "Version": "1.0.1",
+  "Version": "1.0.1.0",
   "ReleaseDate": "2026-12-19",
   "DownloadUrl": "https://github.com",
-  "PackageUrl": "",
-  "SHA256": "",
+  "PackageUrl": "https://github.com/addgshare-gif/EdgeIEModeManagerStandard-Updates/releases/download/V_1.0.1.0/EdgeIEModeManagerStandard_V_1.0.1.0_Update.zip",
+  "SHA256": "8BE18567D5F7D429BB1A46FA27400025D03D0F91452336BE7E3C9297EE4840B7",
   "ReleaseNotes": "Initial commercial release of Edge IE Mode Manager Standard."
 }
